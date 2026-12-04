@@ -21,6 +21,9 @@ Before using you must first connect all devices to MAX! Cube via MAX! Firmware.
 
 ## Changelog
 
+### **WORK IN PROGRESS**
+* (@GermanBluefox) js-controller 8 no longer lists the port of the MAX! Cube (`port`) as used by the adapter: the adapter only connects to it
+
 ### 1.0.4 (2021-07-15)
 * (thost96/Apollon77) optimize for js-controller 3.3
 

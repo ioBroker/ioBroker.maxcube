@@ -80,6 +80,7 @@
         },
         "platform": "javascript/Node.js",
         "mode": "daemon",
+        "declareUsedResources": false,
         "loglevel": "info",
         "licenseInformation": {
             "type": "free",
