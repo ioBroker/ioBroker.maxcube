@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "maxcube",
-        "version": "1.0.4",
+        "version": "1.0.5",
         "news": {
+            "1.0.5": {
+                "en": "js-controller 8 no longer lists the port of the MAX! Cube (`port`) as used by the adapter: the adapter only connects to it",
+                "de": "js-controller 8 listet den Port des MAX! Cube (`port`) nicht mehr als vom Adapter benutzt: Der Adapter verbindet sich nur mit ihm",
+                "ru": "js-controller 8 больше не показывает порт MAX! Cube (`port`) как используемый адаптером: адаптер только подключается к нему",
+                "pt": "O js-controller 8 deixa de listar a porta do MAX! Cube (`port`) como usada pelo adaptador: o adaptador apenas se conecta a ela",
+                "nl": "js-controller 8 vermeldt de poort van de MAX! Cube (`port`) niet langer als gebruikt door de adapter: de adapter maakt er alleen verbinding mee",
+                "fr": "js-controller 8 ne liste plus le port du MAX! Cube (`port`) comme utilisé par l'adaptateur : l'adaptateur s'y connecte seulement",
+                "it": "js-controller 8 non elenca più la porta del MAX! Cube (`port`) come usata dall'adattatore: l'adattatore si collega soltanto ad essa",
+                "es": "js-controller 8 ya no muestra el puerto del MAX! Cube (`port`) como usado por el adaptador: el adaptador solo se conecta a él",
+                "pl": "js-controller 8 nie wyświetla już portu MAX! Cube (`port`) jako używanego przez adapter: adapter tylko się z nim łączy",
+                "uk": "js-controller 8 більше не показує порт MAX! Cube (`port`) як використовуваний адаптером: адаптер лише підключається до нього",
+                "zh-cn": "js-controller 8 不再将 MAX! Cube 的端口（`port`）列为适配器使用的端口：适配器只是连接到它"
+            },
             "1.0.4": {
                 "en": "(thost96/Apollon77) optimize for js-controller 3.3",
                 "de": "(thost96/Apollon77) optimieren für js-controller 3.3",
@@ -53,16 +66,6 @@
                 "en": "Try to read wall thermostat",
                 "de": "Versuche WandThermostat zu lesen",
                 "ru": "Читает настенные термостаты"
-            },
-            "0.1.1": {
-                "en": "use local maxcube lib",
-                "de": "Benutze lokale maxcube Bibliothek",
-                "ru": "используется локальная версия библиотеки maxcube"
-            },
-            "0.1.0": {
-                "en": "intial commit",
-                "de": "intial commit",
-                "ru": "intial commit"
             }
         },
         "title": "Max! Cube",
