@@ -102,5 +102,7 @@ jobs:
         with:
           node-version: '22.x'
           install-command: 'npm install'
+          # no package-lock.json in this repository, so there is nothing to cache
+          package-cache: 'false'
           build: false
           github-token: ${{ secrets.GITHUB_TOKEN }}
