@@ -1,7 +1,7 @@
 /* jshint -W097 */// jshint strict:false
 /*jslint node: true */
-var expect = require('chai').expect;
-var setup  = require(__dirname + '/lib/setup');
+const assert = require('node:assert');
+const setup = require('@iobroker/legacy-testing');
 
 var objects = null;
 var states  = null;
@@ -105,7 +105,7 @@ describe('Test ' + adapterShortName + ' adapter', function() {
         this.timeout(60000);
         checkConnectionOfAdapter(function (res) {
             if (res) console.log(res);
-            expect(res).not.to.be.equal('Cannot check connection');
+            assert.notStrictEqual(res, 'Cannot check connection');
             objects.setObject('system.adapter.test.0', {
                     common: {
 
